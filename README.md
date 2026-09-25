@@ -32,14 +32,3 @@ I build AI-driven products and the engineering teams, systems, and strategy that
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Cloud Infrastructure](https://img.shields.io/badge/Cloud_Architecture-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
----
-
-### 📊 GitHub Metrics
-
-*(Note: Replace `bonfocchi` with your exact GitHub username if it differs slightly)*
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bonfocchi&show_icons=true&theme=radical" alt="Ricardo's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bonfocchi&theme=radical" alt="Ricardo's GitHub Streak" />
-</p>
