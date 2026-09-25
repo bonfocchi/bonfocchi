@@ -1,6 +1,6 @@
 # Hi, I'm Ricardo Bonfocchi Ventura 👋
 
-**Product Leader & Former CTO | AI System Architecture | Machine Learning**
+****Product Leader, Founder & Former CTO | AI System Architecture | Machine Learning****
 
 I build AI-driven products and the engineering teams, systems, and strategy that carry them. Over 18 years across engineering, product, entrepreneurship, and technology leadership, I’ve moved between building systems from scratch and shaping the product and business decisions around them. 
 
@@ -8,8 +8,8 @@ I build AI-driven products and the engineering teams, systems, and strategy that
 
 ### 🚀 Current Focus
 - 🔭 **Currently building:** AI System Architecture & optimizing backend performance.
-- 🌱 **Deepening expertise in:** Machine Learning & GenAI (Deeplearning.ai / Stanford Certified).
-- 💼 **Background:** Former CTO & Head of Product scaling zero-to-one platforms and leading global, distributed teams.
+- 🌱 **Deepening expertise in:** Machine Learning & Deep Learning (Deeplearning.ai / Stanford Certified).
+- 💼 **Background:** Product leader, former founder, former CTO, & Head of Product taking zero-to-one SaaS platforms from scratch to acquisition, scaling globally, and leading distributed teams.
 - 📫 **Reach me at:** [hey@bonfocchi.com](mailto:hey@bonfocchi.com) or connect on [LinkedIn](https://linkedin.com/in/bonfocchi).
 - 🌐 **Website:** [bonfocchi.com](https://bonfocchi.com)
 
