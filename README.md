@@ -19,8 +19,8 @@ I build AI-driven products and the engineering teams, systems, and strategy that
 
 #### AI & Data
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![GenAI](https://img.shields.io/badge/GenAI_&_LLMs-000000?style=for-the-badge&logo=openai&logoColor=white)
 
 #### Core Engineering
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
