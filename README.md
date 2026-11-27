@@ -7,8 +7,8 @@ I build AI-driven products and the engineering teams, systems, and strategy that
 ---
 
 ### 🚀 Current Focus
-- 🔭 **Currently building:** Multi-agent systems & optimizing backend performance..
-- 🌱 **Deepening expertise in:** Agentic AI & Multi-Agent Systems, building on Machine Learning & Deep Learning (DeepLearning.AI / Stanford certified)..
+- 🔭 **Currently building:** AI system architecture, agentic AI, and multi-agent systems.
+- 🌱 **Deepening expertise in:** Agentic AI & Multi-Agent Systems, building on Machine Learning & Deep Learning (DeepLearning.AI / Stanford certified).
 - 💼 **Background:** Product leader, former founder, former CTO, & Head of Product taking zero-to-one SaaS platforms from scratch to acquisition, scaling globally, and leading distributed teams.
 - 📫 **Reach me at:** [hey@bonfocchi.com](mailto:hey@bonfocchi.com) or connect on [LinkedIn](https://linkedin.com/in/bonfocchi).
 - 🌐 **Website:** [bonfocchi.com](https://bonfocchi.com)
