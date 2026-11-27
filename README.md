@@ -1,6 +1,6 @@
 # Hi, I'm Ricardo Bonfocchi Ventura 👋
 
-****Product Leader, Founder & Former CTO | AI System Architecture | Multi-Agent Systems | Machine Learning****
+****Product Leader, Founder & Former CTO | AI Systems Architecture | Multi-Agent Systems | Machine Learning****
 
 I build AI-driven products and the engineering teams, systems, and strategy that carry them. Over 18 years across engineering, product, entrepreneurship, and technology leadership, I’ve moved between building systems from scratch and shaping the product and business decisions around them. 
 
